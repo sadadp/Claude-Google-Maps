@@ -32,8 +32,15 @@ GIROS = {
                         h2="Para pedir", cta="Escríbenos →", intro="{a}, {b} y más. Escríbenos por WhatsApp para cualquier duda."),
     "gimnasio": dict(cita="Hola, quiero informes para ir a conocer el gym.", btn="Pedir informes por WhatsApp", sec="En el gym",
                      h2="Lo que hay", cta="Ven a conocernos →", intro="{a}, {b} y más. Escríbenos por WhatsApp y te damos informes."),
+    "mecanico": dict(cita="Hola, quiero cotizar un servicio para mi auto.", btn="Cotizar por WhatsApp", sec="Servicios",
+                     h2="En el taller", cta="Pide tu cotización →", intro="{a}, {b} y más. Escríbenos por WhatsApp y te cotizamos."),
+    "estetica": dict(cita="Hola, quiero agendar una cita.", btn="Agendar por WhatsApp", sec="Servicios",
+                     h2="Lo que hacemos", cta="Agenda tu cita →", intro="{a}, {b} y más. Escríbenos por WhatsApp y te damos tu cita."),
+    "consultorio": dict(cita="Hola, me gustaría agendar una consulta.", btn="Agendar por WhatsApp", sec="Servicios",
+                        h2="Lo que atendemos", cta="Agenda tu consulta →", intro="{a}, {b} y más. Escríbenos por WhatsApp y te damos tu cita."),
 }
-ETIQ_GIRO = {"dentista": "Consultorio dental", "barberia": "Barbería", "restaurante": "Café y cocina", "gimnasio": "Gimnasio"}
+ETIQ_GIRO = {"dentista": "Consultorio dental", "barberia": "Barbería", "restaurante": "Café y cocina", "gimnasio": "Gimnasio",
+             "mecanico": "Taller mecánico", "estetica": "Estética", "consultorio": "Consultorio médico"}
 
 
 def giro_label(p):
