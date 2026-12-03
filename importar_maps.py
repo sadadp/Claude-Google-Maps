@@ -8,7 +8,7 @@ Solo toma negocios reales del archivo: con teléfono, abiertos, en Puebla/Cholul
 No inventa datos: servicios genéricos del giro se marcan con "revisar": true para confirmarlos.
 """
 import csv, json, re, sys, unicodedata
-from copy_mensajes import secuencia
+from copy_mensajes import secuencia, nombre_corto
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -166,12 +166,12 @@ def main(path):
              "whatsapp_num": "521" + t, "direccion": (r.get("address") or "").strip(), "horario": horario(r.get("open_hours")),
              "calificacion": f"{cal:.1f}", "resenas": res, "maps": r.get("link", ""), "revisar": True,
              "servicios" if giro not in ("restaurante", "gimnasio", "barberia") else "items": SERVICIOS[giro]}
-        corto = re.sub(r"^(Dra?\.?|Lic\.?|Consultorio|Clínica|Taller)\s+", "", nombre.split(" | ")[0])
+        corto = re.sub(r"^(Dra?\.?|Lic\.?|Consultorio|Clínica|Taller)\s+", "", nombre_corto(nombre))
         trato = re.match(r"(Dra?\.|Lic\.|Doctor|Doctora)", nombre)
         k = len(nuevos)
         sec = {"m1": M1[k % 3].format(c=corto, cal=p["calificacion"], res=res), **secuencia(giro, len(pros) + k, bool(trato))}
         if trato:
-            sec["m1"] = f"Hola, {nombre.split(' | ')[0]}, ¿qué tal? Vi su perfil en Google, {p['calificacion']} con {res} reseñas. Se nota que sus pacientes salen contentos."
+            sec["m1"] = f"Hola, {nombre_corto(nombre)}, ¿qué tal? Vi su perfil en Google, {p['calificacion']} con {res} reseñas. Se nota que sus pacientes salen contentos."
         pros.append(p); marcas[slug] = marca; msgs[slug] = sec; nuevos.append(p)
     for f, d in (("prospectos.json", pros), ("marcas.json", marcas), ("mensajes.json", msgs)):
         (ROOT / f).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

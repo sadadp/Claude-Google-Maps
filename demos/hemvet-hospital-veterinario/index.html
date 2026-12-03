@@ -58,7 +58,7 @@ body{font-size:15px}
 .hrs h2{font:700 clamp(32px,5vw,56px)/1 var(--d);letter-spacing:-.03em;text-transform:uppercase}
 .hours td{font:500 clamp(17px,2vw,22px) var(--d);padding:18px 0}
 .cta{display:block;margin-top:88px;background:var(--acc);color:var(--on);text-decoration:none;padding:40px 22px}
-.cta b{display:block;font:800 clamp(34px,6vw,76px)/.95 var(--d);letter-spacing:-.04em;text-transform:uppercase}
+.cta b{display:block;font:800 clamp(26px,6vw,76px)/.95 var(--d);text-wrap:balance;letter-spacing:-.04em;text-transform:uppercase}
 .cta span{display:block;margin-top:18px;font-weight:500}
 .addr{display:grid;gap:8px;padding:32px 0;border-bottom:1px solid var(--line)}
 @media(min-width:900px){
@@ -77,7 +77,7 @@ body{font-size:15px}
 <header class="wrap strip"><span>Hospital veterinario</span><span>★ 4.0 en Google</span><a href="tel:+522221697249">+52 222 169 7249</a></header>
 <main class="wrap">
   <section class="hero">
-    <h1 class="fit">HEMVET Hospital Veterinario</h1><script>(function(){function f(){document.querySelectorAll('h1.fit').forEach(function(h){h.style.fontSize='';h.style.overflowWrap='normal';var n=parseFloat(getComputedStyle(h).fontSize),i=0;while(h.scrollWidth>h.clientWidth+1&&i++<40){n*=.95;h.style.fontSize=n+'px'}})}f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f)})()</script>
+    <h1 class="fit">HEMVET Hospital Veterinario</h1><script>(function(){function f(){document.querySelectorAll('.fit').forEach(function(h){h.style.fontSize='';h.style.maxWidth='';h.style.overflowWrap='normal';if(h.scrollWidth>h.clientWidth+1)h.style.maxWidth='none';var n=parseFloat(getComputedStyle(h).fontSize),i=0;while(h.scrollWidth>h.clientWidth+1&&i++<40){n*=.95;h.style.fontSize=n+'px'}})}f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f)})()</script>
     <div class="big">
       <div><p class="lab">Calificación</p><div class="num">4.0</div></div>
       <div><p class="lab">Opiniones</p><div class="num">321</div></div>
@@ -86,7 +86,7 @@ body{font-size:15px}
   </section>
   <section class="grid4"><div><span>01</span><h3>Consulta veterinaria</h3></div><div><span>02</span><h3>Vacunación</h3></div><div><span>03</span><h3>Desparasitación</h3></div><div><span>04</span><h3>Cirugía y esterilización</h3></div></section>
   <section class="hrs"><h2>Horario</h2><table class="hours"><tr><td>Lun-Mar</td><td>24 horas</td></tr><tr><td>Mié</td><td>5:30-21:00</td></tr><tr><td>Jue</td><td>8:00-23:30</td></tr><tr><td>Vie-Dom</td><td>24 horas</td></tr></table></section>
-  <a class="cta" href="https://wa.me/5212221697249?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota."><b>Agenda tu cita →</b><span>Escríbenos por WhatsApp y te respondemos.</span></a>
+  <a class="cta" href="https://wa.me/5212221697249?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota."><b class="fit">Agenda tu cita →</b><span>Escríbenos por WhatsApp y te respondemos.</span></a>
   <section class="addr"><p class="lab">Dirección</p><p>Plaza San José, Blvd. Atlixco 37-Loc 31, San José Vista Hermosa, 72190 Heroica Puebla de Zaragoza, Pue., México</p><a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=HEMVET%20Hospital%20Veterinario%2C%20Plaza%20San%20Jos%C3%A9%2C%20Blvd.%20Atlixco%2037-Loc%2031%2C%20San%20Jos%C3%A9%20Vista%20Hermosa%2C%2072190%20Heroica%20Puebla%20de%20Zaragoza%2C%20Pue.%2C%20M%C3%A9xico" target="_blank" rel="noopener">Abrir en Google Maps</a></section>
 </main>
 <footer class="wrap foot">HEMVET Hospital Veterinario · +52 222 169 7249<br>Vista previa de diseño. Datos públicos de Google Maps.</footer>

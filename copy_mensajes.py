@@ -40,3 +40,10 @@ def secuencia(giro, k, usted=False):
         for a, b in USTED:
             s = {kk: v.replace(a, b) for kk, v in s.items()}
     return s
+
+
+def nombre_corto(nombre):
+    """Quita la cola de SEO de los nombres de Maps: 'Dental X | Implantes - Puebla (Sucursal)' -> 'Dental X'."""
+    import re
+    n = re.split(r"\s+[|I•·–—-]\s+|\s*\(|\s*,\s+", nombre.strip())[0].strip()
+    return n if len(n) >= 3 else nombre.strip()

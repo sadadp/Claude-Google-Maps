@@ -971,14 +971,6 @@
   "display": "Syne",
   "sans": "DM Sans"
  },
- "importadora-y-agropecuaria-jimenez-s-a-de-c-v": {
-  "layout": "editorial",
-  "bg": "#F7F4EE",
-  "ink": "#1C1A17",
-  "acc": "#B45309",
-  "display": "Fraunces",
-  "sans": "DM Sans"
- },
  "centro-veterinario-pets": {
   "layout": "swiss",
   "bg": "#FFFFFF",
@@ -2708,14 +2700,6 @@
   "display": "Playfair Display",
   "sans": "DM Sans",
   "on": "#111111"
- },
- "barbamala-educacion-escuela-de-barberia": {
-  "layout": "editorial",
-  "bg": "#FBF6F3",
-  "ink": "#2A1F1D",
-  "acc": "#B4536A",
-  "display": "Cormorant Garamond",
-  "sans": "DM Sans"
  },
  "the-barber-place-solesta": {
   "layout": "editorial",

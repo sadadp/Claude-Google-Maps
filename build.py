@@ -3,6 +3,7 @@ import json, re, subprocess
 from pathlib import Path
 from urllib.parse import quote
 from jinja2 import Environment, FileSystemLoader
+from copy_mensajes import nombre_corto
 
 ROOT = Path(__file__).parent
 url = subprocess.run(["git", "remote", "get-url", "origin"], capture_output=True, text=True, cwd=ROOT).stdout.strip()
@@ -51,7 +52,7 @@ def giro_label(p):
 
 def intro(p):
     a, b = (item(x)[0] for x in p["servicios"][:2])
-    return GIROS[p["giro"]]["intro"].format(a=a, b=b if p["giro"] == "restaurante" else b.lower())
+    return GIROS[p["giro"]]["intro"].format(a=a, b=b if p["giro"] == "restaurante" and not p.get("revisar") else b.lower())
 
 
 def item(x):
@@ -71,7 +72,7 @@ for i, p in enumerate(prospectos, 1):
     p = {**p, "servicios": p.get("servicios") or p["items"]}
     g = GIROS[p["giro"]]
     m = marcas[p["slug"]]
-    nom = p["nombre"].split(" | ")[0]
+    nom = nombre_corto(p["nombre"])
     corto = re.sub(r"^(Dra\. |Hospital Veterinario |Consultorio (Dental |Dentista )?)", "", nom)
     *ini, fin = nom.split(" ")
     html = env.get_template(f"layouts/{m['layout']}.html").render(

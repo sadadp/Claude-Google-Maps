@@ -58,7 +58,7 @@ body{font-size:15px}
 .hrs h2{font:700 clamp(32px,5vw,56px)/1 var(--d);letter-spacing:-.03em;text-transform:uppercase}
 .hours td{font:500 clamp(17px,2vw,22px) var(--d);padding:18px 0}
 .cta{display:block;margin-top:88px;background:var(--acc);color:var(--on);text-decoration:none;padding:40px 22px}
-.cta b{display:block;font:800 clamp(34px,6vw,76px)/.95 var(--d);letter-spacing:-.04em;text-transform:uppercase}
+.cta b{display:block;font:800 clamp(26px,6vw,76px)/.95 var(--d);text-wrap:balance;letter-spacing:-.04em;text-transform:uppercase}
 .cta span{display:block;margin-top:18px;font-weight:500}
 .addr{display:grid;gap:8px;padding:32px 0;border-bottom:1px solid var(--line)}
 @media(min-width:900px){
@@ -77,7 +77,7 @@ body{font-size:15px}
 <header class="wrap strip"><span>Gimnasio</span><span>★ 4.3 en Google</span><a href="tel:+522223276204">+52 222 327 6204</a></header>
 <main class="wrap">
   <section class="hero">
-    <h1 class="fit">Strength Fit Fitness Center Pue</h1><script>(function(){function f(){document.querySelectorAll('h1.fit').forEach(function(h){h.style.fontSize='';h.style.overflowWrap='normal';var n=parseFloat(getComputedStyle(h).fontSize),i=0;while(h.scrollWidth>h.clientWidth+1&&i++<40){n*=.95;h.style.fontSize=n+'px'}})}f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f)})()</script>
+    <h1 class="fit">Strength Fit Fitness Center Pue</h1><script>(function(){function f(){document.querySelectorAll('.fit').forEach(function(h){h.style.fontSize='';h.style.maxWidth='';h.style.overflowWrap='normal';if(h.scrollWidth>h.clientWidth+1)h.style.maxWidth='none';var n=parseFloat(getComputedStyle(h).fontSize),i=0;while(h.scrollWidth>h.clientWidth+1&&i++<40){n*=.95;h.style.fontSize=n+'px'}})}f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f)})()</script>
     <div class="big">
       <div><p class="lab">Calificación</p><div class="num">4.3</div></div>
       <div><p class="lab">Opiniones</p><div class="num">184</div></div>
@@ -86,7 +86,7 @@ body{font-size:15px}
   </section>
   <section class="grid4"><div><span>01</span><h3>Área de pesas</h3></div><div><span>02</span><h3>Cardio</h3></div><div><span>03</span><h3>Clases grupales</h3></div><div><span>04</span><h3>Inscripción y mensualidad</h3></div></section>
   <section class="hrs"><h2>Horario</h2><table class="hours"><tr><td>Lun-Vie</td><td>6:00-0:00</td></tr><tr><td>Sáb-Dom</td><td>8:00-18:00</td></tr></table></section>
-  <a class="cta" href="https://wa.me/5212223276204?text=Hola%2C%20quiero%20informes%20para%20ir%20a%20conocer%20el%20gym."><b>Ven a conocernos →</b><span>Escríbenos por WhatsApp y te respondemos.</span></a>
+  <a class="cta" href="https://wa.me/5212223276204?text=Hola%2C%20quiero%20informes%20para%20ir%20a%20conocer%20el%20gym."><b class="fit">Ven a conocernos →</b><span>Escríbenos por WhatsApp y te respondemos.</span></a>
   <section class="addr"><p class="lab">Dirección</p><p>Plaza Legaspi, Blvrd Interamericano 5902, 72830 San Bernardino Tlaxcalancingo, Pue., México</p><a class="lnk" href="https://www.google.com/maps/search/?api=1&amp;query=Strength%20Fit%20Fitness%20Center%20Pue%2C%20Plaza%20Legaspi%2C%20Blvrd%20Interamericano%205902%2C%2072830%20San%20Bernardino%20Tlaxcalancingo%2C%20Pue.%2C%20M%C3%A9xico" target="_blank" rel="noopener">Abrir en Google Maps</a></section>
 </main>
 <footer class="wrap foot">Strength Fit Fitness Center Pue · +52 222 327 6204<br>Vista previa de diseño. Datos públicos de Google Maps.</footer>

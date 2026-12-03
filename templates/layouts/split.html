@@ -22,7 +22,7 @@
 {% block body %}
 <div class="page">
   <aside class="side">
-    <div><p class="lab">{{ giro_label }}</p><h1>{{ p.nombre }}</h1></div>
+    <div><p class="lab">{{ giro_label }}</p><h1 class="fit">{{ p.nombre }}</h1><script>(function(){function f(){document.querySelectorAll('.fit').forEach(function(h){h.style.fontSize='';h.style.maxWidth='';h.style.overflowWrap='normal';if(h.scrollWidth>h.clientWidth+1)h.style.maxWidth='none';var n=parseFloat(getComputedStyle(h).fontSize),i=0;while(h.scrollWidth>h.clientWidth+1&&i++<40){n*=.95;h.style.fontSize=n+'px'}})}f();if(document.fonts)document.fonts.ready.then(f);addEventListener('resize',f)})()</script></div>
     <div>
       <div class="rate"><span>★ {{ p.calificacion }} en Google</span><span>{{ p.resenas }} reseñas</span></div>
       <a class="btn" href="{{ wa }}">{% include 'wa.svg' %}{{ g.btn }}</a>
