@@ -2,6 +2,8 @@
 # Se lanza desde el celular: app de GitHub > Actions > "Buscar negocios" > Run workflow.
 name: Buscar negocios
 on:
+  push:
+    paths: ["scraper/ejecutar.txt"]   # cambiar este archivo lanza una búsqueda
   workflow_dispatch:
     inputs:
       profundidad:
@@ -22,7 +24,7 @@ jobs:
             -v "$PWD/scraper/consultas.txt:/queries.txt:ro" -v "$PWD/out:/out" \
             gosom/google-maps-scraper \
             -input /queries.txt -results /out/results.csv -lang es \
-            -depth "${{ inputs.profundidad }}" -c 4 -exit-on-inactivity 3m
+            -depth "${{ inputs.profundidad || '2' }}" -c 4 -exit-on-inactivity 3m
           wc -l out/results.csv
       - uses: actions/setup-python@v5
         with:
