@@ -178,5 +178,3774 @@
   "acc": "#A87B14",
   "display": "Syne",
   "sans": "DM Sans"
+ },
+ "dental-angelopolis": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dental-aesthetics-puebla": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dental-home-dientes-y-ratones": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "fabiola-matheus-mf-smile-studio": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dentista-y-ortodoncista-en-puebla": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "jimenez-clinica-dental": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "letona-dental-studio": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "basteeth": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dental-greys": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dra-xochitl-cortes-dentista-para-ninos-puebla": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dental-osdent": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dentalitz-especialidades-dentales": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dental-center-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "clinica-de-especialidades-medicas-dentales": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "macdent-mx": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dental-hernandez-y-podologia": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "vialdent-consultorio-dental": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dental-center": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dentalmat": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dental-center-camino-real-a-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "orto-dental-clinic": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "clinica-dental-lopez-zepeda": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-dental": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "clinica-dental-satelite-cholula": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "ortodental": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "samovi-dent-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dentamerica-clinica-especializada": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dra-monica-acosta-dentista": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dental-angelopolis-clinicas-sucursal-palmas": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "glow-dental-studio": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dentista-griselle-contreras": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "clinica-dental-especialidad": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "consultorio-dental-y-ortodoncia-sucursal-palafox": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dental-health-puebla": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "clinica-dental-cd-alfonso-jimenez-rivera": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "consultorio-dental-roal": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "consultorio-dental-rg": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dientitos-en-accion-sucursal-puebla": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dentista-en-puebla-dra-jezebel-sosa-ortega": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "odontologo-en-puebla-maria-antonieta-lopez-y-lop": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-dental-y-ortodoncia": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dentista-24-horas": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dentinay": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "inspira-dent-sucursal-la-paz": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "molarz-dental-studio": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "clinica-alea-dental": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "my-dentist": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "odontologia-integral-dr-oscar-azcarate-tendilla": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "odontopediatra-dra-liliana-a-hermida-reyna": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-dental-ale-magdaleno": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "sd-odontology": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "sidental": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "ortodoncia-dr-javier-elizalde": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "salud-bucal-pue": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "zivadent": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "good-smile-dentistry": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "clinica-dental-lumina": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "montes-dental-care": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "odontologia-en-san-andres-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "dra-veronica-hernandez": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "odontologia-esteta": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "sonridientes-clinica-odontologica": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "hogar-dental-clinica-de-especialidades-san-pedro": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "smile-consultorio-dental-cy": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "clinica-de-especialidades-dentales-health-dent-p": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "clinica-dental-centauro-en-puebla": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "consultorio-de-odontologia-y-medicina-integral-y": {
+  "layout": "split",
+  "bg": "#EEF2F7",
+  "ink": "#0F172A",
+  "acc": "#2563EB",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "gestcare-dental": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0B1220",
+  "acc": "#0E7490",
+  "display": "Space Grotesk",
+  "sans": "Inter"
+ },
+ "clinica-dental-i-implantes-i-carillas-i-diseno-d": {
+  "layout": "editorial",
+  "bg": "#F6F7F4",
+  "ink": "#14201C",
+  "acc": "#0F766E",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "cattoz-centro-clinico-para-pequenos-felinos": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "bark-vet-center": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "pet-care-vet-clinica-veterinaria": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "mundo-canino-la-paz": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "hospital-veterinario-unidad-de-pequenas-especies": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-jhp-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "centro-medico-veterinario": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "estilo-guau": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "hospital-veterinario-de-cholula": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "felinosvetmx": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "sonrisa-animal": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "zoo-clinica-veterinaria": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "vet-zooper-vetzooper": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "golden-pet-s-centro-veterinario": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "ninas-pet": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "servicios-medicos-veterinarios-cara-de-perro": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "zavaleta-vet-center": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "pet-paradise": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-rosete": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-domini-canis": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "medikans": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-dexter-s": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-san-francisco": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "farmacia-y-clinica-veterinaria-vida-animal": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "hospital-veterinario-balam-centro": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "hospital-central-para-mascotas": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "reproscan-veterinaria": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-bicus": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "alpha-puebla-centro-veterinario": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "mimilavetz-consultorio-veterinario": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "importadora-y-agropecuaria-jimenez-s-a-de-c-v": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "centro-veterinario-pets": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-mafer": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "hemvet-hospital-veterinario": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-los-angeles": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "veterinaria-corsario": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-dr-jaime-reyes-franco": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "veterinaria-canito": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "medico-veterinario": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "pet-city": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "veterinaria-la-croqueta": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "centro-veterinario-wego": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "azteca-veterinaria-sucursal-cholula": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "veterinaria-huellitas-y-garritas": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "vet-mascotas-con-estilo": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "centro-veterinario-peek-ka-an": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "bull-s-doc-clinica-veterinaria": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "medicandog": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "veterinaria-tzocuilac": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "chuba-veterinaria": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "b-e-pets-clinica-veterinaria": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "farmacia-veterinaria-balbi-suc-camino-real": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-san-andres": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria-pet-s-care": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "miau-guau-angelopolis-en-petco": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "veterinaria-24-horas-urgencias-y-emergencias": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "medical-fauna-hospital-veterinario": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "huellitas-y-huesitos": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "veterinaria-de-asis": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "veterinaria-superrito": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "clinica-veterinaria": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "angelopolis-clinica-veterinaria": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "salud-animal": {
+  "layout": "editorial",
+  "bg": "#F7F4EE",
+  "ink": "#1C1A17",
+  "acc": "#B45309",
+  "display": "Fraunces",
+  "sans": "DM Sans"
+ },
+ "medica-vet": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#111111",
+  "acc": "#15803D",
+  "display": "Syne",
+  "sans": "DM Sans"
+ },
+ "automotriz-san-luis": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-mecanico-automotriz-euromotors-cuaxitl-ma": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "servicio-automotriz-rojas": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "centro-de-servicio-automotriz-la-radial": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-automotriz-zamora": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "millan-centro-de-servicio-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-cuami": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "mecanico-rodrigo-cholula": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "servicio-cholula": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "vr-servicio-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "herrejon-car-service-garage": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "conbertti": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "lg-garage-automotive": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "precision-mecanica": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-beto-s": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "sia-sistema-integral-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "scal-motors": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "muse-beauty-bar": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "tisha-salon-de-belleza": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "soho-beauty-studio": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "belala": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "tu-estetica": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "mia-bella-salon-y-spa-sucursal-lomas": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-gonchis": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "joshua-estilistas": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "beauty-studio-by-juana-vazquez": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "hairspa-las-torres": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-diana": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-mtl": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "clinic-body-line": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "ula-salon-de-belleza": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "am-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "toyo-tires-jc-automotriz-cholula-puebla": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-mecanico-servicio-especializado-caselis-s": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "talachas-y-motoservicio-valera": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-electrico-automotriz-tecman": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "electrico-y-mecanico-automotriz-el-jarocho": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "servicio-mecanico-repcar": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-leon": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "frenos-de-aire-zapata": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "masterworks-puebla": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "lupsor": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-en-puebla": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "centro-automotriz-esteban-de-antunano-taller-mec": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "auto-servicio-rosales": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-mecanico-servicio-automotriz-castillo": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-autolife-puebla": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "castanos-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-automotriz-los-pits": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-mecanico-centro-automotriz-chalmita": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-automotriz-diaz": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "servicio-automotriz-carvi": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-automotriz-emet": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "rt-puebla-mecanica-automotriz-especializada": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "servicio-automotriz-herrera": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "centro-automotriz-cecar": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "taller-mecanico-automotriz-auto-service-la-nueva": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "cruzer-s-taller-automotriz-desde-1965": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "rpm-ingenieria-automotriz-taller-mecanico-en-pue": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "servicio-automotriz-casco": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "maestro-dani-automotive-repair-mechanics": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "raicer-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "framex-automotriz": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "servicio-abc-automotriz": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "mecanica-automotriz-harap": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "taller-mecanico-garcia": {
+  "layout": "split",
+  "bg": "#101214",
+  "ink": "#ECEDEE",
+  "acc": "#EAB308",
+  "display": "Space Grotesk",
+  "sans": "Inter",
+  "on": "#111111"
+ },
+ "servicio-automotriz": {
+  "layout": "swiss",
+  "bg": "#F3F3F1",
+  "ink": "#111111",
+  "acc": "#D97706",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "estetica-ernes-en-cholula-puebla": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "noa-s-studio-y-spa": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "amaite-spa": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-esplendor": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "inara-studio": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "patry-lash-puebla": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "spa-zen-sacion": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "rose-gold-studio-cholula": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "majesty": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "studio-glam": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "veronica-alvarez-hair-salon-estetica-salon-de-be": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "esmeralda-rodriguez-salon-de-belleza": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "body-face-cholula-norma-contreras-vera-cosmiatra": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "luz-de-luna-estetica": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "salon-de-belleza-ilusion-nails-spa-cholula-puebl": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "salon-de-belleza-maylu": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "chula-en-cholula": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "beauty-stories-hair-mani-make-up": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "sissors-estetica-unisex": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "salon-de-cris": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-raquel": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-marisol": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "nudo-salon-de-belleza": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "creacion-estilo-estetica-unisex": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "bi-belleza-integral-salon": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-y-barberia-puebla": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-unisex-delmar": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-unisex-abraham": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-kasu": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "elizabeth-hair-studio": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-castillo": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "estetica-jose": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "la-femme": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-grisdan-sucursal-centro": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "margoth-salon-de-belleza-puebla": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-unisex-lara": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "piscil": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "estetica-la-tijera": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-unisex-karely": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "kinki-studio": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "sensebene": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "lassio-salon": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "studio-m": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "espejos-salon-spa": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "acetona-la-paz": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "zana-mas-que-un-spa": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "antonieta-galina-beauty-time": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "beaute-el-y-ella": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-maleny": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "ondelle-express": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "estetica-for-you-estilo-elegancia": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "bella-luna-salon-spa": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "le-salon-by-sandra-torres": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "fla-casa-estetica": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "once-once-salon": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "lmc-beauty-studio-puebla": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "garde-beauty-salon": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "salon-belleza-de-corazon": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "sensations-hair-beauty-and-spa": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "amy-dominguez": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "hello-beauty-spa-lomas": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "cortes-y-estilo-edy": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "salon-unisex-caroline": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "salon-chulada": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "medusa-beauty-studio": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "kiara-bella-studio": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "c-glam-estudio-de-belleza": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "miriana-gilbon-stylist": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "zarela-salon-de-belleza-y-barberia": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "casa-dalia-plaza-w": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "brosse-salon": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "unique-barber": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "barberia-y-peluqueria-senor-barbero-camino-real-": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "leguan-barber-shop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "beat-beat-barber-shop": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barber-san-diego": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "barberia-pinche-pancho": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barberia-peluqueria-zeus": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "forty-barber-shop": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "look-barber-studio": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "bota-roja-hair-salon": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barberia-y-salon-charlie": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "gossip-nails-coffee-bar": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "chic-the-nail-lounge": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "the-barber-one": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "classic-cuts-barbershop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "tonico-barberia": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "pionk-s-barber-studio": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "tokio-barber": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "la-barbershop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "wera-s-barber-shop": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "brow-s-and-scissors": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "xhunybarber": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "rehabitec-fisioterapia": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "reqpera-fisioterapia-y-rehabilitacion": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "r4-fisioterapia-regenerativa": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "alluz-fisioterapia": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "kuntoutus-fisioterapia": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapeuta-andres-molina-cabanas": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "l-moon": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fintev-fisioterapia-integral-villalobos": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "josh-barber-studio": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "matus-barbershop": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "los-trinidad-taller": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "dalton-barber-club": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "the-cloud-barber": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "barber-luxury": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barberia-el-dorado-puebla": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "los-angeles-barber-studio-mx": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "brooks-barber-studio-salon": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "hades-barber-13": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barbamala-educacion-escuela-de-barberia": {
+  "layout": "editorial",
+  "bg": "#FBF6F3",
+  "ink": "#2A1F1D",
+  "acc": "#B4536A",
+  "display": "Cormorant Garamond",
+  "sans": "DM Sans"
+ },
+ "the-barber-place-solesta": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "215-barber-studio": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "the-barber-luck": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "the-barber-place-lomas-de-angelopolis-barberia-e": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barberia-quique-barber": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "barberia-lavish": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "kings-barbers": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "magnate-selecto-barberia": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "barberia-clippers-barber-shop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "the-boss-barberia": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "machine-barber-shop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "scorpion-barber-shop": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "adn-barber-shop-lomas": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "barberia-y-spa-badass": {
+  "layout": "split",
+  "bg": "#121212",
+  "ink": "#F1ECE4",
+  "acc": "#C08A3E",
+  "display": "Playfair Display",
+  "sans": "DM Sans",
+  "on": "#111111"
+ },
+ "the-guetto-barber-shop": {
+  "layout": "editorial",
+  "bg": "#16130F",
+  "ink": "#EFE8DC",
+  "acc": "#9F2D20",
+  "display": "Instrument Serif",
+  "sans": "Inter"
+ },
+ "lomas-training-angelopolis": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "maison-sport-lomas": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "studio-pilates-lomas-de-angelopolis": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "wellness-fitness-and-aesthetic-center": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "lomas-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "consultorio-medico-dr-sergio-rocha-martinez": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "vimedic-centro-medico-san-andres": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-medico-militar-dr-carlos-espino-tand": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dra-vania-hernandez-avila": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dra-guadalupe-flores-carreon": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "consultorio-medico-dr-rodolfo-zacarias": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "la-reserva": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "casa-peninsular": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "restaurante-corazon-de-san-pedro": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "macaria-gastronomia-de-mercado": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "la-pringa": {
+  "layout": "split",
+  "bg": "#F4EFEA",
+  "ink": "#1F1B18",
+  "acc": "#8A5A44",
+  "display": "Instrument Serif",
+  "sans": "Plus Jakarta Sans"
+ },
+ "restaurante-la-casa-alemana-en-san-pedro-cholula": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "la-cobacha": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cus-cus-cus": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "valiente-kitchen-bar": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "divara-restaurant-bar": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "el-rinconcito-pet-friendly-suc-cd-judicial": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "meson-garibaldi-poblano-cholula": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "el-regio-parrilla": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "casa-xica": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "la-saladita-barra-de-mariscos": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "menjurjeria-milagros": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "zibela-brunch-house": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "restaurante-milli-cocina-de-maices": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "casa-amora": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "barrio": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "sabor-a-puebla": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "casa-bacuuza": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "restaurante-grilia": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "italia-gourmet": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "lena-y-vino-puebla": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "consultorio-medico": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dr-jonathan-tlacuilo-ramirez-medicina-general-he": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "medica-inn": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "cafe-carmin": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cucurru-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "dua-tueste": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "barra-de-cafe-conciencia": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "bendito-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "ebenezer": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "silvestra-cafe-de-especialidad-salon-de-te-panad": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "almendra-brunch-cholula": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-pajcha": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cantina-lomas": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "guisarte-sonata": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "la-minerva-sonata": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "luga-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "biblos-lomas-comida-libanesa": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "la-principal-espresso-bar": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-cultura": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-galeria-amparo": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "frenchies-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-quintal": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-milagros": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "mi-barrio-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-tal-cholula": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-tocino": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "plant-neta-cafe-vegan-food": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-local-cholula": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-excelto": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-con-amor": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "the-coffee-york-la-paz": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "miel-negra": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "estacion-83": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "green-tara-la-paz": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "barra-cafe-77": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "panade-horno-y-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "noa-matcha-milk-tea-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "restaurante-kamafruta": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cocoton-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "amargo-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-amore-espresso": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "latente-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-irlandes": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "corazon-contento-cafeteria": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "trick-or-treat-coffee": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "toasty": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "zegaya-cafe-de-autoria": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "cafe-ramcafe-sonata": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "tarlets-coffee-sonata": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "serena-morena-break-inn": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "idilio-cocina-cafe": {
+  "layout": "carta",
+  "bg": "#F7F1E6",
+  "ink": "#22180F",
+  "acc": "#9A3412",
+  "display": "Playfair Display",
+  "sans": "DM Sans"
+ },
+ "infitness-zona-san-pedro-cholula": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "kcgym-fitness-center": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "one-fitness": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "aztec-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "the-lab-fitness": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "gym-de-calistenia-en-cholula-puebla-cali-fresh-b": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "cenit-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "bull-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "gym-body-fitness": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "strong-center": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "aguilar-s-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "gym-puebla": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "pod1um-winners-place": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "instituto-castaneda-taekwondo-centro": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "cdm-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "gimnasio-tlalocan": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "gym-muscle-industry-y-clases-de-zumba": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "strength-fit-fitness-center-pue": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "zeus-greek-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "sport-line-fitness-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "frogs-gym-puebla": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "magno-gym-la-paz": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "borregos-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "retgo-gym": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "crossfit-legatus": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0A0A0A",
+  "acc": "#DC2626",
+  "display": "Syne",
+  "sans": "Inter"
+ },
+ "medica-fem": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-medico-clinica-lomas": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapia-quiropractico-y-masajes-sergio-a-lo": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "fisio-prays": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapia-san-diego": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "cholu-fisio": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisio-ac": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "ar-centro-de-fisioterapia-y-salud": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapia-zen": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "consultorio-de-fisioterapia-prime-fisio": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "clinica-de-fisioterapia-fisiolution-san-gabriel": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "calea-fisioterapia-y-bienestar": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapia-cordero-ft": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "gaci-fisioterapia-integral": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "benefisio-rehabilitacion": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "althea-fisioterapia-wellness": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisiocare": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "fisioterapeuta-ortopedico-y-deportivo-saul-romer": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "andrea-rojas-fisioterapeuta": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "physior-life-centro-de-fisioterapia-y-rehabilita": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "dr-miguel-angel-moran-sanchez-medicina-materno-f": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "dra-deni-guzman-ginecologa-en-puebla": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "fisioterapeuta-de-piso-pelvico-endo-power-crista": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "prime-motion-fisioterapia-torre-1-angelopolis": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
+ },
+ "sport-therapy-fisioterapia-deportiva-y-rehabilit": {
+  "layout": "swiss",
+  "bg": "#FFFFFF",
+  "ink": "#0F172A",
+  "acc": "#0369A1",
+  "display": "Plus Jakarta Sans",
+  "sans": "Inter"
+ },
+ "atavana-padel-state-alta-fisioterapia-humanista": {
+  "layout": "editorial",
+  "bg": "#F5F7F6",
+  "ink": "#13201B",
+  "acc": "#047857",
+  "display": "Fraunces",
+  "sans": "Inter"
  }
 }
