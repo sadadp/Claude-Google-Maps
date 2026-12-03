@@ -1,0 +1,46 @@
+# Busca negocios sin página en Google Maps, arma demos y mensajes, y los sube a la rama.
+# Se lanza desde el celular: app de GitHub > Actions > "Buscar negocios" > Run workflow.
+name: Buscar negocios
+on:
+  workflow_dispatch:
+    inputs:
+      profundidad:
+        description: "Lotes de ~20 resultados por búsqueda (1 a 5)"
+        default: "2"
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Correr google-maps-scraper (gosom, sin API key)
+        run: |
+          mkdir -p out
+          docker run --rm -e DISABLE_TELEMETRY=1 \
+            -v "$PWD/scraper/consultas.txt:/queries.txt:ro" -v "$PWD/out:/out" \
+            gosom/google-maps-scraper \
+            -input /queries.txt -results /out/results.csv -lang es \
+            -depth "${{ inputs.profundidad }}" -c 4 -exit-on-inactivity 3m
+          wc -l out/results.csv
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Agregar negocios sin sitio y generar demos
+        run: |
+          pip install jinja2
+          python3 importar_maps.py out/results.csv | tee out/resumen.txt
+          python3 build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resultados-maps
+          path: out/
+      - name: Subir a la rama
+        run: |
+          git config user.name "buscar-negocios"
+          git config user.email "actions@users.noreply.github.com"
+          git add prospectos.json marcas.json mensajes.json demos index.html MENSAJES_PARA_ENVIAR.txt
+          git diff --cached --quiet && echo "Sin negocios nuevos" && exit 0
+          git commit -m "Negocios nuevos desde Google Maps ($(grep -o 'Agregados: [0-9]*' out/resumen.txt))"
+          git push

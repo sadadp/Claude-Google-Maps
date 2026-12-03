@@ -8,6 +8,7 @@ Solo toma negocios reales del archivo: con teléfono, abiertos, en Puebla/Cholul
 No inventa datos: servicios genéricos del giro se marcan con "revisar": true para confirmarlos.
 """
 import csv, json, re, sys, unicodedata
+from copy_mensajes import secuencia
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -59,15 +60,6 @@ ON_CLARO = {"#EAB308", "#C08A3E"}  # acentos claros: texto oscuro encima
 M1 = ["Hola, ¿qué tal? Vi su perfil de {c} en Google, {cal} con {res} reseñas. Se nota que la gente sale contenta.",
       "Hola, ¿cómo están? Estaba viendo {c} en Google y traen {cal} con {res} opiniones, muy bien.",
       "¡Hola! Me topé con {c} en Google, {res} reseñas y {cal} de calificación. Eso no se ve diario."]
-M2 = ["Me tomé unos minutos y les armé una muestra de cómo se vería su página en el celular, con botón directo a su WhatsApp: {link}",
-      "Les preparé una demo rápida de su página en celular, con sus datos y un botón para que les escriban directo: {link}"]
-M3 = ["Si les late, se las dejo publicada con su código QR para imprimir o subir a Instagram. Son $600 con su dominio propio incluido y queda lista en 48 hrs. ¿Cómo la ven?",
-      "Si les gusta, se las publico con su código QR para el mostrador o Instagram. Son $600 con su dominio propio incluido y queda lista en 48 hrs. ¿Qué dicen?"]
-SEG = ["Hola de nuevo, ¿alcanzaron a ver la página? Si quieren otro color o cambiar algo, se los ajusto sin compromiso.",
-       "¿Qué tal? Nomás para saber si vieron la demo. Cualquier cambio que quieran, me dicen."]
-USTED = {"ustedes": "usted", "les ": "le ", "Les ": "Le ", "se las": "se la", "traen": "tiene", "están": "está",
-         "ven?": "ve?", "dicen?": "dice?", "alcanzaron": "alcanzó", "quieren": "quiere", "vieron": "vio",
-         "se los": "se lo", "quieran": "quiera", "les escriban": "le escriban", "me dicen": "me dice", "les gusta": "le gusta", "les late": "le late"}
 
 
 def slugify(s):
@@ -177,11 +169,9 @@ def main(path):
         corto = re.sub(r"^(Dra?\.?|Lic\.?|Consultorio|Clínica|Taller)\s+", "", nombre.split(" | ")[0])
         trato = re.match(r"(Dra?\.|Lic\.|Doctor|Doctora)", nombre)
         k = len(nuevos)
-        sec = {"m1": M1[k % 3].format(c=corto, cal=p["calificacion"], res=res), "m2": M2[k % 2], "m3": M3[k % 2], "seg": SEG[k % 2]}
+        sec = {"m1": M1[k % 3].format(c=corto, cal=p["calificacion"], res=res), **secuencia(giro, len(pros) + k, bool(trato))}
         if trato:
             sec["m1"] = f"Hola, {nombre.split(' | ')[0]}, ¿qué tal? Vi su perfil en Google, {p['calificacion']} con {res} reseñas. Se nota que sus pacientes salen contentos."
-            for a, b in USTED.items():
-                sec = {kk: v.replace(a, b) for kk, v in sec.items()}
         pros.append(p); marcas[slug] = marca; msgs[slug] = sec; nuevos.append(p)
     for f, d in (("prospectos.json", pros), ("marcas.json", marcas), ("mensajes.json", msgs)):
         (ROOT / f).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
