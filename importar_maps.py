@@ -172,6 +172,7 @@ def main(path):
         sec = {"m1": M1[k % 3].format(c=corto, cal=p["calificacion"], res=res), **secuencia(giro, len(pros) + k, bool(trato))}
         if trato:
             sec["m1"] = f"Hola, {nombre_corto(nombre)}, ¿qué tal? Vi su perfil en Google, {p['calificacion']} con {res} reseñas. Se nota que sus pacientes salen contentos."
+        sec["m1"] += sec.pop("gancho")
         pros.append(p); marcas[slug] = marca; msgs[slug] = sec; nuevos.append(p)
     for f, d in (("prospectos.json", pros), ("marcas.json", marcas), ("mensajes.json", msgs)):
         (ROOT / f).write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

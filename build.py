@@ -66,7 +66,7 @@ marcas = json.loads((ROOT / "marcas.json").read_text(encoding="utf-8"))
 prospectos = json.loads((ROOT / "prospectos.json").read_text(encoding="utf-8"))
 mensajes = json.loads((ROOT / "mensajes.json").read_text(encoding="utf-8"))
 
-ETIQUETAS = [("m1", "Mensaje 1"), ("m2", "Mensaje 2"), ("m3", "Mensaje 3"), ("seg", "Seguimiento (48 h)")]
+ETIQUETAS = [("m1", "Mensaje 1"), ("r1", "Recordatorio si no contesta (1 día)"), ("m2", "Mensaje 2, cuando conteste"), ("seg", "Recordatorio del 2"), ("m3", "Mensaje 3, cuando conteste"), ("r3", "Recordatorio del 3")]
 filas, txt = [], []
 for i, p in enumerate(prospectos, 1):
     p = {**p, "servicios": p.get("servicios") or p["items"]}
